@@ -20,5 +20,3 @@ HOW TO BUILD THIS KERNEL!!!
 	If any error occurs for some unknown reason, run these.
 	make shamu_defconfig
 	make
-
-	If you are experiencing further issues or have any questions about memory reservation locations for projects like MultiROM, please email eaterofbinary@gmail.com
